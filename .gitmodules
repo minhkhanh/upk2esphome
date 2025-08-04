@@ -1,0 +1,3 @@
+[submodule "upk2esphome"]
+	path = upk2esphome
+	url = https://github.com/libretiny-eu/upk2esphome
